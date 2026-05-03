@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poetsen+One&display=swap');
+
+
+/* font-family: "Cormorant Garamond", serif;*/
+/*font-family: "Nunito Sans", sans-serif;*/
+/* font-family: "Poetsen One", sans-serif;*/
+
+
+header{
+    padding: 30px;
+    text-align: center;
+    background-image:url("picture/header_background.jpg") ;
+    background-position: center;
+    font-size: 30px;
+    color: #fff2cb;
+    margin-bottom: 15px;
+}
+h1 header{
+     font-family: "Cormorant Garamond", serif;
+}
+header p {
+ font-family: "Poetsen One", sans-serif;
+ 
+}
+
+.container{
+    display: flex;
+    align-items: stretch;
+   gap: 10px;
+   margin-top: 10px;
+ }
+
+ nav{
+    background:#95cad1;
+  background-size:cover ;
+  background-position: center;
+}
+
+nav ul{
+ list-style-type: none;
+ margin:0px;
+padding: 0px;
+}
+    
+nav li a {
+    display:block;
+    width:100%;
+    color:#ffffff;
+     font-family: "Poetsen One", sans-serif;
+    padding: 20px;
+    text-align: center;
+    text-decoration: none;
+    box-sizing: border-box;
+   }
+
+li a:hover{
+    background-color: #80c460;
+    color: #ffffff;
+    border-radius: 10px;
+   }
+
+main{
+flex: 1;
+ font-family: "Nunito Sans", sans-serif;
+}
+
+body{
+   margin-left: 10px; 
+}
+
+
+
+footer{
+    background: #80c460;
+    padding: 5px;
+    margin-top: 10px;
+}
+
+
+
+

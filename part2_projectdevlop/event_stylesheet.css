@@ -1,0 +1,14 @@
+section img{
+    max-width: 240px;
+    height: auto;
+}
+
+
+section h2{
+    margin-bottom: 0;
+   flex: 0 0 100%;
+}
+section p{
+margin: 0;
+flex:2;
+}
